@@ -14,3 +14,6 @@
 
 ## Store MIMOSA
 [Visit-site] - (https://max-chicus.github.io/store-mimosa/)
+
+## Weblayout
+[Visit-site] - (https://max-chicus.github.io/weblayout/)
