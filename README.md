@@ -3,6 +3,9 @@
 ## Landing Page
 [Visit-site] - (https://max-chicus.github.io/landing-page/)
 
+## Landing Page
+[Visit-site] - (https://tglogistics.md/ru/)
+
 ## Store (Landing)
 [Visit-site] - (https://max-chicus.github.io/store-landing/)
 
